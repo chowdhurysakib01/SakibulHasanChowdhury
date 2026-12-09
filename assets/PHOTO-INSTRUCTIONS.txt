@@ -1,0 +1,1 @@
+Replace assets/me.jpg with your own portrait. Keep the filename exactly me.jpg. The home page already loads this path.
